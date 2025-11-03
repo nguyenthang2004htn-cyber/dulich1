@@ -1,0 +1,679 @@
+/* Hero Section Styles */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    font-weight: 700;
+    margin-bottom: 20px;
+    animation: color-cycle 5s infinite linear;
+    background: linear-gradient(90deg, #00ff59, #eeff00, #0318f5);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+@keyframes color-cycle {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+.hero p {
+    font-size: 1.5em;
+    color: #f0f0f0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+}
+
+/* Header and Navigation Styles */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    border-bottom: 1px solid #dee2e6;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+
+header.scrolled {
+    background: white;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    font-size: 1.3em;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #007bff;
+    bottom: -5px;
+    left: 0;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s ease-out;
+}
+
+nav ul li a:hover {
+    color: #007bff;
+}
+
+nav ul li a:hover::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.auth-buttons button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Modal Styles */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1001; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; 
+    background-color: rgb(0,0,0); 
+    background-color: rgba(0,0,0,0.4); 
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto; 
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%; 
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-content h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.modal-content input[type=text], .modal-content input[type=password], .modal-content input[type=email]{
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.modal-content button[type=submit]{
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Image hover effect */
+img {
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.destinations {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.destination-card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    height: 250px;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.destination-card p {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #ffc107;
+    color: black;
+    margin: 0;
+    padding: 10px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.exclusive-tour {
+    background-color: #ffc107;
+    text-align: center;
+    padding: 30px 20px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.exclusive-tour h2 {
+    margin: 0 0 10px;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.tour-packages {
+    padding: 20px;
+}
+
+.departure-point {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    background-color: #e9ecef;
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: fit-content;
+
+}
+
+.package-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+.package-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+}
+
+.duration {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ffc107;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.package-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.package-card-content {
+    padding: 20px;
+}
+
+.package-card-content h3 {
+    margin: 0 0 10px;
+    font-size: 1.2em;
+}
+
+.price {
+    color: #dc3545;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.dates {
+    color: #6c757d;
+}
+
+.cta {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.cta button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 20px 40px;
+    font-size: 1.2em;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(220, 53, 69, 0.4);
+    transition: all 0.3s ease;
+}
+
+.cta button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(220, 53, 69, 0.6);
+}
+
+.why-choose-us {
+    background-color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.why-choose-us h2 {
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+.reasons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.reason-card {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.reason-card img {
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.who-is-it-for {
+    display: flex;
+    align-items: center;
+    padding: 50px 20px;
+    background-color: #f8f9fa;
+}
+
+.who-content {
+    flex: 1;
+}
+
+.who-content h2 {
+    font-size: 2em;
+    color: #ffc107;
+}
+
+.who-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.who-content li {
+    margin-bottom: 10px;
+}
+
+.who-buttons button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.who-images {
+    flex: 1;
+    position: relative;
+}
+
+.who-image-1, .who-image-2 {
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    width: 70%;
+}
+
+.who-image-2 {
+    position: absolute;
+    bottom: -40px;
+    right: 0;
+    width: 60%;
+}
+
+.more-destinations {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.more-destination-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.more-destination-card {
+    text-align: left;
+}
+
+.more-destination-card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.featured-tours {
+    padding: 50px 20px;
+}
+
+.featured-tours h2 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+.featured-tour-card {
+    display: flex;
+    margin-bottom: 50px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.featured-tour-content {
+    flex: 1;
+    padding: 30px;
+}
+
+.featured-tour-content h3 {
+    color: #ffc107;
+    font-size: 1.8em;
+}
+
+.featured-tour-content ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.featured-tour-content li {
+    margin-bottom: 10px;
+}
+
+.featured-tour-content .airline {
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.featured-tour-content button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1em;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.featured-tour-images {
+    flex: 1;
+    display: flex;
+}
+
+.featured-tour-images img {
+    width: 50%;
+
+    object-fit: cover;
+}
+
+.registration {
+    display: flex;
+    padding: 50px;
+    background-color: #007bff;
+    color: white;
+}
+
+.registration-form {
+    flex: 1;
+}
+
+.registration-form h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.registration-form input,
+.registration-form select,
+.registration-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+.registration-form button {
+    background-color: #dc3545;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+}
+
+.registration-image {
+    flex: 1;
+}
+
+.registration-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.testimonials {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.testimonial-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.testimonial-card {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.testimonial-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.rating {
+    color: #ffc107;
+}
+
+.faq {
+    padding: 50px 20px;
+}
+
+.faq-item {
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    cursor: pointer;
+    background-color: #f8f9fa;
+}
+
+.faq-answer {
+    padding: 15px;
+    display: none;
+}
+
+.final-banner {
+    background-color: #ffc107;
+    text-align: center;
+    padding: 20px;
+    font-weight: 600;
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    padding: 50px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.social-icons img {
+    width: 30px;
+    margin-right: 10px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap');
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5em;
+    }
+
+    .hero p {
+        font-size: 1.2em;
+    }
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        margin-top: 20px;
+    }
+
+    .auth-buttons {
+        margin-top: 20px;
+    }
+
+    .modal-content {
+        width: 80%;
+        margin: 20% auto;
+    }
+
+    .who-is-it-for, .registration, .featured-tour-card {
+        flex-direction: column;
+    }
+
+    .who-images {
+        margin-top: 20px;
+    }
+
+    .featured-tour-images {
+        flex-direction: column;
+    }
+
+    .featured-tour-images img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 2em;
+    }
+
+    .hero p {
+        font-size: 1em;
+    }
+
+    .package-cards, .reasons, .more-destination-cards, .testimonial-cards, .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-content {
+        width: 95%;
+        margin: 20% auto;
+    }
+
+    .who-image-2 {
+        display: none;
+    }
+}

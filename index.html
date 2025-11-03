@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vietrantour - Thailand Tours</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator/qrcode.js"></script>
+</head>
+<body>
+   
+    
+    <div class="container1">
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#">TRANG CHỦ</a></li>
+                    <li><a href="#destinations">ĐIỂM ĐẾN </a></li>
+                    <li><a href="#tour">TOUR</a></li>
+                    <li><a href="#contact">ĐẶT VÉ</a></li>
+                    <li><a href="#lienhe">LIÊN HỆ</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button id="loginBtn">Đăng nhập</button>
+                <button id="registerBtn">Đăng ký</button>
+            </div>
+        </header>
+
+        <!-- The Modals -->
+        <div id="loginModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Đăng nhập</h2>
+                <form>
+                    <input type="text" placeholder="Tên đăng nhập">
+                    <input type="password" placeholder="Mật khẩu">
+                    <button type="submit">Đăng nhập</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="registerModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Đăng ký</h2>
+                <form id="registrationForm">
+                    <input type="text" placeholder="Tên đăng nhập" name="username">
+                    <input type="email" placeholder="Email" name="email">
+                    <input type="password" placeholder="Mật khẩu" name="password">
+                    <button type="submit">Đăng ký</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="qrModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Mã QR của bạn</h2>
+                <div id="qrcode"></div>
+            </div>
+        </div>
+
+        <main>
+            <section class="hero">
+                <h1>TOUR MỌI NƠI - KHÔNG LO HẾT HƠI</h1>
+                <p>Du lịch đúng nơi - Trải nghiệm đúng nghĩa</p>
+            </section>
+
+            <section class="destinations" id="destinations">
+                <div class="destination-card">
+                    <img src="https://www.vietnambooking.com/wp-content/uploads/2019/09/dia-diem-du-lich-ha-giang-3.jpg" alt="HÀ GIANG">
+                    <p>HÀ GIANG</p>
+                </div>
+                <div class="destination-card">
+                    <img src="https://media.loveitopcdn.com/3426/thumb/nui-ba-1.jpg" alt="NÚI BÀ ĐEN">
+                    <p>NÚI BÀ ĐEN </p>
+                </div>
+                <div class="destination-card">
+                    <img src="https://vcdn1-dulich.vnecdn.net/2022/03/31/thac-Ban-Gioc-Cao-Bang-8614-1648729935.jpg?w=0&h=0&q=100&dpr=1&fit=crop&s=14zFbBkd6hgbDfwOrjQPyQ" alt="Thác Erawan">
+                    <p>CAO BẰNG</p>
+                </div>
+                <div class="destination-card">
+                    <img src="https://storage.googleapis.com/blogvxr-uploads/2025/04/1db5b615-dia-diem-du-lich-da-lat-mien-phi-3498062.png" alt="ĐÀ LẠT">
+                    <p>ĐÀ LẠT</p>
+                </div>
+            </section>
+
+            <section class="exclusive-tour" id="exclusive-tour">
+                <h2>CHÙM TOUR ĐỘC QUYỀN CỦA VIETNAMTOUR</h2>
+                <p>100% thời gian để bạn tận hưởng nghỉ dưỡng – khám phá – trải nghiệm các văn hoá đặc trưng tại đất nước VIỆT NAM<p>
+            </section>
+
+            <div class="departure-point">
+                <p>ĐIỂM KHỞI HÀNH: TP HỒ CHÍ MINH</p>
+            </div>
+           
+            <section class="tour-packages">
+                <div class="package-cards">
+                    <div class="package-card">
+                        <div class="duration">5 ngày 4 đêm</div>
+                        <img src="https://storage.googleapis.com/blogvxr-uploads/2025/04/1db5b615-dia-diem-du-lich-da-lat-mien-phi-3498062.png" alt="Bangkok - Pattaya - Koh Larn">
+                        <div class="package-card-content">
+                            <h3>ĐÀ LẠT - LÂM VIÊN - LÂM ĐỒNG</h3>
+                            <p class="price">Giá trọn gói từ: 9.700.000₫</p>
+                            <p class="dates">K/H: 16, 23/10 & 15, 26/11/2025</p>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <div class="duration">5 ngày 4 đêm</div>
+                        <img src="https://media.loveitopcdn.com/3426/thumb/nui-ba-1.jpg" alt="Bangkok - Khao Yai - Nakhon Ratchasima">
+                        <div class="package-card-content">
+                            <h3>NÚI BÀ ĐEN - TÂY NINH </h3>
+                            <p class="price">Giá trọn gói từ: 4.950.000₫</p>
+                            <p class="dates">K/H: 16, 23/10 & 15, 26/11/2025</p>
+                        </div>
+                    </div>
+                    <div class="package-card">
+                        <div class="duration">5 ngày 4 đêm</div>
+                        <img src="https://igotravel.vn/wwwroot/resources/upload/tong-hop-cac-hinh-thuc-du-lich-pho-bien-nhat-tai-viet-nam.png" alt="Bangkok - Kanchanaburi">
+                        <div class="package-card-content">
+                            <h3>BÃI BIỂN MŨI NÉ - LÂM ĐỒNG</h3>
+                            <p class="price">Giá trọn gói từ: 4.950.000₫</p>
+                            <p class="dates">K/H: 16, 23/10 & 15, 26/11/2025</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta">
+                <button>ĐĂNG KÝ TƯ VẤN NGAY</button>
+            </section>
+
+            
+
+            <section class="who-is-it-for">
+                <div class="who-content">
+                    <h2>TOUR TRẢI NGHIỆM CÓ LỢI ÍCH GÌ?</h2>
+                    <ul>
+                        <li>- Giảm căng thẳng và cải thiện sức khỏe tinh thần: Du lịch giúp bạn tạm rời xa công việc, áp lực cuộc sống, từ đó giảm nguy cơ trầm cảm và lo âu.
+                            
+                            </li>
+                        <li>- Mở rộng hiểu biết văn hóa: Tiếp xúc với các nền văn hóa khác nhau giúp bạn hiểu rõ hơn về thế giới, tăng khả năng thích nghi và tư duy đa chiều.
+                        </li>
+                        <li>- Tạo kỷ niệm đáng nhớ: Mỗi chuyến đi là một hành trình lưu giữ những khoảnh khắc đặc biệt, giúp bạn có thêm động lực sống tích cực.
+
+                        </li>
+                        <li>- Kết nối với bạn bè mới: Du lịch tạo điều kiện gặp gỡ nhiều người từ các vùng miền khác nhau, mở rộng mạng lưới quan hệ.
+
+                        </li>
+                    </ul>
+                    <div class="who-buttons">
+                        <button>Bạn muốn một chuyến đi</button>
+                        <button>Bạn thích đi mua sắm</button>
+                        <button>Bạn muốn khám phá chậm</button>
+                    </div>
+                </div>
+                <div class="who-images">
+                    <img src="https://bcp.cdnchinhphu.vn/thumb_w/777/Uploaded/duongphuonglien/2020_09_24/giai%20nhat%20thuyen%20hoa.jpg" alt="Thailand Image 1" class="who-image-1">
+                    <img src="https://dulichsaigon.edu.vn/wp-content/uploads/2024/01/tim-hieu-dinh-nghia-du-lich-va-cac-loai-hinh-du-lich.jpg" alt="Thailand Image 2" class="who-image-2">
+                </div>
+            </section>
+
+            <section class="more-destinations">
+                <h2>DU LỊCH VIỆT NAM CÓ GÌ ?</h2>
+                <p>Du lịch Việt Nam có vô vàn điều hấp dẫn: từ thiên nhiên kỳ vĩ, di sản văn hóa đặc sắc đến ẩm thực phong phú và con người thân thiện. Mỗi vùng miền đều mang một vẻ đẹp riêng biệt khiến du khách mê đắm.</p>
+                <div class="more-destination-cards">
+                    <div class="more-destination-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZd8YrZ0EOnPxSDLIIItkLwsqHrsMX6-8MDQ&s"width="200"height="200" alt="Kanchanaburi">
+                        <h3>CẦU VÀNG</h3>
+                        <p>Đây là Cầu Vàng – một trong những biểu tượng du lịch nổi tiếng của Việt Nam, nằm tại khu du lịch Bà Nà Hills, thành phố Đà Nẵng.
+                        </p>
+                    </div>
+                    <div class="more-destination-card">
+                        <img src="https://cafefcdn.com/203337114487263232/2023/4/6/3333380841899454470574571287910598869949696n-168071279892983372222-1680747018859-1680747021440472371967.jpeg"width="200"height="200" alt="KHAO YAI">
+                        <h3>LŨNG CÚ</h3>
+                        <p> Đây là một nơi săn mây cực đẹp cho những khách du lịch, địa điểm săn mây đỉnh nhất Lũng Cú</p>
+                    </div>
+                    <div class="more-destination-card">
+                        <img src="https://bcp.cdnchinhphu.vn/Uploaded/dangdinhnam/2016_08_14/hinh-anh-tuong-lai-nao-cho-nganh-du-lich-tinh-quang-ninh-1.jpg"width="200"height="200" alt="KOH LARN">
+                        <h3>ĐÀ LẠT </h3>
+                        <p>Không khí thoáng mát quanh năm, một địa điểm du lịch nổi tiếng của Lâm Đồng</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="featured-tours" id="tour">
+                <h2>Các Gói Tour Nổi Bật</h2>
+                <div class="featured-tour-card">
+                    <div class="featured-tour-content">
+                        <h3>NINH BÌNH - HÀ GIANG   – VIỆT NAM –  (5N4Đ)</h3>
+                        <p class="price">Giá từ: 3.700.000đ</p>
+                        <p class="dates">K/H: 16, 23/10 & 15, 26/11/2025</p>
+                        <h4>Điểm tham quan & trải nghiệm:</h4>
+                        <ul>
+                            <li>- Tam Cốc – Bích Động hoặc Tràng An, thuộc tỉnh Ninh Bình.   </li>
+                            <li>- Đặc trưng là núi đá vôi, sông nước uốn lượn, ruộng lúa xanh mướt – tạo nên khung cảnh như tranh thủy mặc.                            </li>
+                            <li>- Ninh Bình được mệnh danh là “Hạ Long trên cạn” và là di sản văn hóa và thiên nhiên thế giới được UNESCO công nhận.                            </li>
+                            <li>- Đây là cột cờ quốc gia nằm ở điểm cực Bắc của Việt Nam, thuộc xã Lũng Cú, huyện Đồng Văn, tỉnh Hà Giang.                            </li>
+                            <li>- Trên đỉnh cột là lá cờ đỏ sao vàng tung bay, biểu tượng thiêng liêng của chủ quyền dân tộc.                            </li>
+                            <li>Khởi hành từ Ninh Bình – tham quan Tràng An, Hang Múa, chùa Bái Đính.</li>
+                            <li>Di chuyển đến Hà Giang – khám phá Quản Bạ, Núi Đôi Cô Tiên, Cổng Trời.</li>
+                            <li>Tự do khám phá các bản làng, ruộng bậc thang, hang động.</li>
+
+                        </ul>
+                        <p class="airline">Hàng không: Vietnam Airlines</p>
+                        <button>ĐĂNG KÝ TƯ VẤN NGAY</button>
+                    </div>
+                    <div class="featured-tour-images">
+                        <img src="https://static.vinwonders.com/2022/11/khu-du-lich-viet-nam-5-1.jpg" alt="Featured Tour Image 1">
+                        <img src="https://boothquangcao.com/elfinder/connector?_token=i7loeRKTeMRPeABkYwu5rqlsuphVKEY59tYNkvOl&cmd=file&target=fls2_Ym9vdGgvYm9vdGggNTQyL2R1IGxpY2ggdmlldCBuYW0ud2VicA" alt="Featured Tour Image 2">
+                    </div>
+                </div>
+
+                <div class="featured-tour-card">
+                    <div class="featured-tour-content">
+                        <h3>PHÚ QUỐC - KIÊN GIANG (5N4Đ)</h3>
+                        <p class="price">Giá từ: 4.950.000đ</p>
+                        <p class="dates">K/H: 16, 23/10 & 15, 26/11/2025</p>
+                        <h4>Điểm tham quan & trải nghiệm:</h4>
+                        <ul>
+                            <li>- Bãi Sao: Cát trắng mịn, nước trong vắt.                            </li>
+                            <li>- VinWonders & Safari Phú Quốc: Khu vui chơi và vườn thú bán hoang dã lớn nhất Việt Nam.                            </li>
+                            <li>- Chợ đêm Dinh Cậu: Thưởng thức hải sản và mua quà lưu niệm.                            </li>
+                            <li>- Lặn ngắm san hô, câu mực đêm, chèo kayak.                            </li>
+                            <li> Bờ đá tự nhiên, nước biển xanh biếc, khung cảnh hoang sơ.</li>
+                            <li>- Lặn biển, khám phá rừng nguyên sinh, xem rùa biển đẻ trứng.                            </li>
+                            <li>- Dinh Cậu, nghĩa trang Hàng Dương: Nơi tưởng niệm các anh hùng liệt sĩ.                            </li>
+                        </ul>
+                        <p class="airline">Hàng không: Vietnam Airlines</p>
+                        <button>ĐĂNG KÝ TƯ VẤN NGAY</button>
+                    </div>
+                    <div class="featured-tour-images">
+                        <img src="https://dulichtoday.vn/wp-content/uploads/2017/04/dao-Phu-Quoc.jpg" alt="Featured Tour Image 3">
+                        <img src="https://dulichviet.com.vn/images/bandidau/top-4-bai-bien-dep-duoc-du-khach-danh-gia-cao-nhat-tai-viet-nam.jpg" alt="Featured Tour Image 3">
+                    </div>
+                </div>
+
+               
+                    
+
+            <section class="registration" id="contact">
+                <div class="registration-form">
+                    <h2>ĐĂNG KÝ<br>Đặt Tour Ngay</h2>
+                    <form id="tourRegistrationForm">
+                        <input type="text" placeholder="Họ và tên" name="fullName">
+                        <input type="tel" placeholder="Số điện thoại" name="phone">
+                        <select name="tour">
+                            <option>Chọn tour quan tâm</option>
+                            <option>LŨNG CÚ</option>
+                            <option>HÀ GIANG</option>
+                            <option>ĐÀ LẠT</option>
+                            <option>PHÚ QUỐC</option>
+                            <option>LÂM ĐỒNG</option>
+                            <option>TÂY NGUYÊN</option>
+                            <option>NHA TRANG</option>
+                            <option>HÀ NỘI</option>
+                            <option>CÀ MAU</option>
+                        </select>
+                        <select name="days">
+                            <option>Chọn ngày</option>
+                            <option>2 ngày 1 đêm</option>
+                            <option>3 ngày 2 đêm</option>
+                            <option>4 ngày 3 đêm</option> 
+                        </select>
+                        <select name="ticketPrice">
+                            <option>Chọn giá vé</option>
+                            <option>4.950.000đ</option>
+                            <option>9.700.000đ</option>
+                        </select>
+                        <textarea placeholder="Ghi chú" name="notes"></textarea>
+                        <button type="submit">Đăng ký </button>
+                    </form>
+                </div>
+                <div class="registration-image">
+                    <img src="https://images.unsplash.com/photo-1509934420-144369238324?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Snorkeling">
+                </div>
+            </section>
+
+            <section class="testimonials">
+                <h2>Khách Hàng Nói Gì Về Vietrantour?</h2>
+                <div class="testimonial-cards">
+                    <div class="testimonial-card">
+                        <p>Trần Hoàng Minh</p>
+                        <div class="rating">★★★★★</div>
+                        <img src="https://images.unsplash.com/photo-1589762144327-a796b4293a54?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Trần Hoàng Minh">
+                        <p>Mình định đưa con trai đi du lịch dịp hè này, cũng đang băn khoăn...</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>Xuân Hồng</p>
+                        <div class="rating">★★★★★</div>
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723a9ce6890?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Xuân Hồng">
+                        <p>Chuyến đi vừa rồi với tour Đà lạt của Vietnamtour thực sự tuyệt vời...</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>Nguyễn Hoàng Tiến</p>
+                        <div class="rating">★★★★★</div>
+                        <img src="https://images.unsplash.com/photo-1597843797435-738a7c29c55b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Nguyễn Hoàng Tiến">
+                        <p>Cả gia đình tôi có chuyến đi đáng nhớ, dịch vụ và điểm đến rất tuyệt...</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="faq">
+                <h2>CÂU HỎI THƯỜNG GẶP</h2>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Giá tour đã bao gồm gì?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Vé máy bay khứ hồi, lưu trú, các bữa ăn theo chương trình, vé tham quan, HDV, bảo hiểm du lịch quốc tế.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Có phát sinh chi phí không?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Không có chi phí  bắt buộc. Chi phí phát sinh chỉ cá nhân như mua sắm tại chợ, tại các điểm du lịch hoặc option tour nếu bạn muốn tham gia thêm.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Tour VIP khác gì tour truyền thống?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Tour truyền thống thường kèm nhiều điểm đi ăn uống . Nhiều tour VIP của Vietnamtour cam kết 100% không phát sinh, toàn bộ thời gian dành cho tham quan, trải nghiệm, nghỉ ngơi và check-in.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Đi tour có phù hợp cho gia đình có trẻ nhỏ hoặc người lớn tuổi không?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Hoàn toàn phù hợp. Lịch trình vừa đủ, HDV hỗ trợ tận tình.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Có thể thay đổi ngày khởi hành không?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Có. Lịch khởi động từ tháng 10/2025, phù hợp nhu cầu của số đông. Tour riêng cho đoàn.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="final-banner">
+                <p>VỚI TOUR DU LỊCH, BẠN ĐƯỢC TẬN HƯỞNG TRỌN VẸN - KHÔNG LÃNG PHÍ THỜI GIAN.</p>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="footer-container"id="lienhe">
+                <div class="footer-logo">
+                    <img src="https://i.ibb.co/m5PVPqxY/LOGOWWEB.png" width="450px" height="250px" alt="Vietrantour Logo">
+                    <div class="social-icons">
+                        <a href="#"><img src="https://i.ibb.co/Dgs1PDvD/FB.png" alt="Facebook"></a>
+                        <a href="#"><img src="https://i.ibb.co/HTBV1TKH/TT.png" alt="TikTok"></a>
+                        <a href="#"><img src="https://i.ibb.co/Y42TQSYv/INTG.png" alt="Instagram"></a>
+                        <a href="#"><img src="https://i.ibb.co/xqPmtTkH/123456.png" alt="Instagram"></a>
+                        <a href="#"><img src="https://i.ibb.co/FbrmKDpg/12345.png" alt="Instagram"></a>
+                    </div>
+                </div>
+                
+                <div class="footer-location">
+                    <h4>VIETRANTOUR LÂM ĐỒNG</h4>
+                    <p>...</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3749.034879976378!2d105.7799340149174!3d19.80000008679901!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x313656667788484d%3A0x4523971253258b3!2sVietrantour%20Thanh%20H%C3%B3a!5e0!3m2!1sen!2s!4v1678886161241!5m2!1sen!2s" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="footer-location">
+                    <h4>VIETRANTOUR TP HỒ CHÍ MINH</h4>
+                    <p>...</p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3701.09638321689!2d105.2188969149488!3d21.80000008552608!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135166161616161%3A0x6c6c6c6c6c6c6c6c!2sVietrantour%20Tuyen%20Quang!5e0!3m2!1sen!2s!4v1678886214531!5m2!1sen!2s" width="100%" height="150" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
